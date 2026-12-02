@@ -1,0 +1,78 @@
+# Workspaces, Window Rules & Layer Rules
+# Ported from mintaddict/coolsetuptypebeat
+
+[workspaces]
+back_and_forth = true
+
+[[window_rule]]
+blur = true
+
+[[window_rule]]
+match.app_id = "^dev\\.noctalia\\.Noctalia$"
+default_floating = false
+default_maximize = true
+
+[[window_rule]]
+match.app_id = "^dev\\.noctalia\\.UmbrielSharePicker$"
+default_floating = true
+default_floating_size_px = { width = 800, height = 600 }
+
+[[window_rule]]
+match.title = "^(Picture-in-Picture|Picture in picture)$"
+default_floating = true
+default_maximize = false
+default_position = { x = 20, y = 20, anchor = "bottom_right" }
+
+[[window_rule]]
+match.title = "^notificationtoasts_.+_desktop"
+default_position = { x = 0, y = 0, anchor = "bottom_right" }
+default_focused = false
+default_pinned = true
+
+[[window_rule]]
+match.app_id = "^vesktop$"
+default_workspace = 2
+default_maximize = true
+default_focused = false
+focus_on_activate = false
+
+[[window_rule]]
+match.app_id = "^steam$"
+default_workspace = 6
+default_maximize = true
+default_focused = false
+focus_on_activate = false
+
+[[window_rule]]
+match.app_id = "^(obs|com\\.obsproject\\.Studio)$"
+default_maximize = true
+
+[[window_rule]]
+match.app_id = "^(pavucontrol|org\\.pulseaudio\\.pavucontrol)$"
+default_floating = true
+default_floating_size_px = { width = 1000, height = 700 }
+
+[[window_rule]]
+match.app_id = "^(Calculator|org\\.gnome\\.Calculator)$"
+default_floating = true
+default_floating_size_px = { width = 400, height = 600 }
+
+[[window_rule]]
+match.app_id = "^dev\\.noctalia\\.luciole-chooser$"
+default_floating = true
+default_floating_size_px = { width = 1100, height = 750 }
+
+[[window_rule]]
+match.app_id = "^com\\.interversehq\\.qView$"
+default_floating = true
+default_position = { x = 0, y = 0, anchor = "center" }
+
+[[layer_rule]]
+match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
+blur = true
+blur_ignore_alpha = 0.5
+blur_popups = true
+
+[[layer_rule]]
+match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd)$"
+blur_optimized = false

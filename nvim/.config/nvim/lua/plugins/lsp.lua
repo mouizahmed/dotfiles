@@ -19,7 +19,8 @@ return {
           map('n', 'gD', vim.lsp.buf.declaration, "Go to declaration")
           map('n', '<leader>rn', vim.lsp.buf.rename, "Rename symbol")
           map({ 'n', 'v' }, '<leader>ca', vim.lsp.buf.code_action, "Code action")
-          map('n', '<leader>cf', function() vim.lsp.buf.format({ async = true }) end, "Format file")          map('n', '<leader>d', vim.diagnostic.open_float, "Show diagnostic")
+          map('n', '<leader>cf', function() vim.lsp.buf.format({ async = true }) end, "Format file")
+          map('n', '<leader>d', vim.diagnostic.open_float, "Show diagnostic")
         end,
       })
     end,

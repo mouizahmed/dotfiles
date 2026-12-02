@@ -1,0 +1,23 @@
+# `libinput` devices settings
+# Coulde be per-device, or general
+# Follows https://docs.noctalia.dev/umbriel/input/
+
+[input]
+middle_click_paste = false
+client_window_drag = false
+
+[input.touchpad]
+tap = true
+
+[input.mouse]
+natural_scroll = false
+left_handed = false
+sensitivity = 0.0
+accel_profile = "flat"
+
+[input.keyboard]
+numlock_toggle = true
+
+[input.focus]
+follows_mouse = "sloppy"
+hover_raises = true

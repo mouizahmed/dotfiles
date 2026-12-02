@@ -1,0 +1,10 @@
+# Your overview settings
+# Ported from mintaddict/coolsetuptypebeat
+
+[overview]
+background_blur = true
+workspace_wallpaper = false
+shortcuts = false
+
+[colors.overview]
+workspace_background = "#00000000"

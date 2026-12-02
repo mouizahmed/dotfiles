@@ -1,0 +1,146 @@
+[shell]
+polkit_agent = true
+font_family = "GoMono Nerd Font"
+corner_radius_scale = 0.0
+card_borders = true
+popup_borders = true
+show_close_buttons = false
+
+[shell.panel]
+control_center_placement = "floating"
+control_center_position = "center"
+session_placement = "floating"
+session_position = "center"
+floating_offset = 2
+
+[shell.session]
+grid = true
+grid_columns = 4
+show_shortcuts = false
+
+[[shell.session.actions]]
+action = "lock"
+enabled = true
+
+[[shell.session.actions]]
+action = "logout"
+enabled = true
+
+[[shell.session.actions]]
+action = "reboot"
+enabled = true
+
+[[shell.session.actions]]
+action = "shutdown"
+enabled = true
+
+[shell.animation]
+enabled = false
+
+[shell.launcher]
+layout = "simple"
+compact = true
+categories = false
+width = 560
+
+[theme]
+mode = "dark"
+source = "custom"
+custom_palette = "mintaddict" # green accent
+
+[bar.default]
+enabled = true
+position = "top"
+thickness = 24
+margin_edge = 0
+margin_ends = 0
+widget_spacing = 10
+radius = 0
+background_opacity = 1.0
+capsule_radius = 0
+capsule_opacity = 0.0
+capsule_border_width = 0.0
+font_family = "GoMono Nerd Font"
+start = ["workspaces", "active_window"]
+center = ["date", "clock"]
+end = ["media", "cpu", "memory", "tray", "notifications", "network", "mic", "volume"]
+
+[widget.workspaces]
+style = "minimal"
+show_labels = true
+label_source = "id"
+focused_output_only = true
+focused_color = "primary"
+occupied_color = "#CCCCCC"
+empty_color = "#505050"
+urgent_color = "error"
+font_scale = 1.1
+
+[widget.date]
+color = "primary"
+format = "%Y-%m-%d"
+show_glyph = false
+font_scale = 1.1
+
+[widget.clock]
+color = "#CCCCCC"
+format = "{:%I:%M:%S %p}"
+show_glyph = false
+font_scale = 1.1
+
+[widget.media]
+hide_when_no_media = true
+
+[widget.media.actions]
+right = "media toggle"
+middle = "media next"
+scroll_up = "media next"
+scroll_down = "media previous"
+
+[widget.cpu]
+type = "sysmon"
+stat = "cpu_usage"
+visualization = "none"
+show_glyph = true
+font_scale = 1.0
+
+[widget.memory]
+type = "sysmon"
+stat = "ram_pct"
+visualization = "none"
+show_glyph = true
+font_scale = 1.0
+
+[widget.notifications]
+hide_when_no_unread = false
+
+[widget.network]
+show_glyph = true
+show_label = false
+
+[widget.bluetooth]
+hide_when_no_connected_device = false
+
+[widget.mic]
+type = "volume"
+device = "input"
+show_glyph = true
+show_label = false
+
+[widget.volume]
+show_glyph = true
+show_label = false
+
+[control_center]
+sidebar = "full"
+sidebar_section = "full"
+width = 760
+
+[notification]
+filter_order = ["fast"]
+
+[notification.filter.fast]
+enabled = true
+match = ""
+match_content = ".*"
+override_duration = 2000

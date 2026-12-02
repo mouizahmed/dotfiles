@@ -1,0 +1,18 @@
+# "Look and feel" of compositor
+# Official documentation https://docs.noctalia.dev/umbriel/appearance/
+
+[appearance]
+prefer_no_csd = true
+opaque_fullscreen = false
+border_width = 3
+corner_radius = 0
+
+[appearance.blur]
+radius = 3
+
+[colors]
+backdrop = "#1C2E22FF"
+
+[colors.border]
+focused = "#5CB874FF"
+unfocused = "#505050FF"

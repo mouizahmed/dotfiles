@@ -27,8 +27,8 @@ Treat the reader as a senior engineering peer. Assume fluency in software engine
 
 ## Git & Commits
 
-- On feature branches and worktrees, commit locally automatically after each verified milestone on multi-step tasks. Do not commit directly to `main`/`master`, push, or open a PR unless asked.
-- Never force-push or rewrite shared history (`rebase`, `amend`, `reset`) without explicit approval.
+- On feature branches and worktrees, commit locally automatically after each verified milestone on multi-step tasks. Do not commit directly to `main`/`master`, push, or open a PR unless asked (or part of an active PR-babysit task).
+- Never force-push or rewrite history on `main`/`master` or shared branches. On your own feature/PR branches and worktrees, rebasing onto base, resolving straightforward conflicts, and pushing with `--force-with-lease` is allowed when updating or babysitting a PR; abort and ask on ambiguous conflicts.
 - Never discard existing uncommitted changes (`git reset --hard`, `git checkout --`, `git clean`) without asking.
 - Keep diffs scoped to the task. Avoid unrelated formatting or refactor churn.
 - Stage specific files rather than `git add -A` when unrelated changes exist. Check `git status` and `git diff --staged` before committing so secrets, `.env` files, or build artifacts are not included.

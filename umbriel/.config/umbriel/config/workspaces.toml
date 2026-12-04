@@ -31,7 +31,6 @@ default_pinned = true
 
 [[window_rule]]
 match.app_id = "^vesktop$"
-default_workspace = 2
 default_maximize = true
 default_focused = false
 focus_on_activate = false

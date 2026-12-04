@@ -27,14 +27,14 @@
 "XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
 "XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
 
-"Mod+Left" = "window-focus-or-output-left"
+"Mod+Left" = "window-focus-left"
 "Mod+Down" = "window-focus-down"
 "Mod+Up" = "window-focus-up"
-"Mod+Right" = "window-focus-or-output-right"
-"Mod+H" = "window-focus-or-output-left"
+"Mod+Right" = "window-focus-right"
+"Mod+H" = "window-focus-left"
 "Mod+J" = "window-focus-down"
 "Mod+K" = "window-focus-up"
-"Mod+L" = "window-focus-or-output-right"
+"Mod+L" = "window-focus-right"
 "Mod+Alt+H" = "output-focus-left"
 "Mod+Alt+L" = "output-focus-right"
 "Mod+Period" = "output-focus-next"
@@ -70,8 +70,8 @@
 "Mod+Ctrl+BracketLeft" = "window-consume-from-left"
 "Mod+Ctrl+BracketRight" = "window-consume-from-right"
 
-"Mod+WheelUp" = "window-focus-or-output-left"
-"Mod+WheelDown" = "window-focus-or-output-right"
+"Mod+WheelUp" = "window-focus-left"
+"Mod+WheelDown" = "window-focus-right"
 "Mod+Shift+WheelUp" = "workspace-previous"
 "Mod+Shift+WheelDown" = "workspace-next"
 "Mod+W" = { action = "overview-toggle", repeat = false }

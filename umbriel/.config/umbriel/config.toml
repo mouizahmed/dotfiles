@@ -9,3 +9,10 @@ files = [
   "config/workspaces.toml",
   "config/overview.toml"
 ]
+
+# Machine-specific, not tracked: monitors and per-machine app placement
+[include.optional]
+files = [
+  "config/outputs.toml",
+  "config/local.toml"
+]

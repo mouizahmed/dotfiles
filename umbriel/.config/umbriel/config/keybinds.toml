@@ -1,5 +1,4 @@
 # Keybinds
-# Ported from mintaddict/coolsetuptypebeat, adapted for Alacritty + Luciole + Noctalia
 
 [keybinds]
 "Mod+Return" = { action = "spawn uwsm-app -T", repeat = false }

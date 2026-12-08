@@ -35,4 +35,3 @@ sort_descending = true
 switch_to_new_tab = false
 type_column_width = 152
 typing_mode = "typeahead"
-view_mode = "grid"

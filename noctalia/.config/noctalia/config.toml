@@ -46,7 +46,7 @@ width = 560
 [theme]
 mode = "dark"
 source = "custom"
-custom_palette = "mintaddict" # green accent
+custom_palette = "emerald" # green accent
 
 [bar.default]
 enabled = true
@@ -63,7 +63,7 @@ capsule_border_width = 0.0
 font_family = "GoMono Nerd Font"
 start = ["workspaces", "active_window"]
 center = ["date", "clock"]
-end = ["media", "cpu", "memory", "tray", "notifications", "network", "mic", "volume"]
+end = ["media", "cpu", "memory", "tray", "notifications", "network", "discord", "mic", "volume"]
 
 [widget.workspaces]
 style = "minimal"
@@ -144,3 +144,9 @@ enabled = true
 match = ""
 match_content = ".*"
 override_duration = 2000
+
+[widget.discord]
+type = "mouizahmed/discord-voice-controls:bar"
+
+[plugins]
+enabled = ["mouizahmed/discord-voice-controls"]

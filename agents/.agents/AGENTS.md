@@ -41,6 +41,7 @@ Treat the reader as a senior engineering peer. Assume fluency in software engine
 
 ## Exploration
 
+- Don't spawn subagents unless I ask or you ask first and I approve. I'll specify the type and reasoning level.
 - When delegating read-only codebase localization to a subagent, instruct it to fan out searches in parallel and return only verified `path:START-END  reason` citations rather than prose summaries.
 
 ## Browser

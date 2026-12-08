@@ -1,11 +1,15 @@
 # Workspaces, Window Rules & Layer Rules
-# Ported from mintaddict/coolsetuptypebeat
 
 [workspaces]
 back_and_forth = true
 
 [[window_rule]]
 blur = true
+
+# Fill the view while a window is alone; reverts when another column appears
+[[window_rule]]
+match.is_alone = true
+default_maximize = true
 
 [[window_rule]]
 match.app_id = "^dev\\.noctalia\\.Noctalia$"
@@ -28,12 +32,6 @@ match.title = "^notificationtoasts_.+_desktop"
 default_position = { x = 0, y = 0, anchor = "bottom_right" }
 default_focused = false
 default_pinned = true
-
-[[window_rule]]
-match.app_id = "^vesktop$"
-default_maximize = true
-default_focused = false
-focus_on_activate = false
 
 [[window_rule]]
 match.app_id = "^steam$"
